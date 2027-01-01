@@ -51,3 +51,22 @@
 *Last updated: 2027-01-01* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/pokanatisaibabu/DSA-solutions/tree/master/0930-binary-subarrays-with-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/pokanatisaibabu/DSA-solutions/tree/master/0930-binary-subarrays-with-sum) |
+## Sliding Window
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/pokanatisaibabu/DSA-solutions/tree/master/0930-binary-subarrays-with-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/pokanatisaibabu/DSA-solutions/tree/master/0930-binary-subarrays-with-sum) |
+<!---LeetCode Topics End-->
